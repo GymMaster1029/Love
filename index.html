@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Valentine ❤️</title>
+
+<style>
+*{box-sizing:border-box}
+body{
+margin:0;
+font-family:Arial, sans-serif;
+background:linear-gradient(180deg,#ff4d6d,#2b0014);
+color:white;
+text-align:center;
+overflow-x:hidden;
+}
+
+/* HEADER */
+.header{
+padding:18px 0;
+background:linear-gradient(90deg,#ff5f8f,#ff2f68);
+font-weight:bold;
+letter-spacing:2px;
+font-size:20px;
+}
+
+/* SCENE */
+.scene{
+background:#f7e9dc;
+padding:70px 0 40px;
+}
+
+/* TREE */
+.tree{
+position:relative;
+width:220px;
+height:260px;
+margin:auto;
+}
+
+.trunk{
+position:absolute;
+bottom:0;
+left:50%;
+transform:translateX(-50%);
+width:28px;
+height:120px;
+background:#8b4513;
+border-radius:4px;
+}
+
+/* HEART LEAVES */
+.leaves{
+position:absolute;
+top:0;
+left:50%;
+transform:translateX(-50%);
+width:220px;
+height:180px;
+}
+
+.leaves span{
+position:absolute;
+font-size:20px;
+animation:float 3s infinite ease-in-out;
+}
+
+/* animation */
+@keyframes float{
+0%{transform:translateY(0)}
+50%{transform:translateY(-8px)}
+100%{transform:translateY(0)}
+}
+
+/* CODE BOX */
+.code-box{
+margin:35px auto;
+width:90%;
+background:#0f172a;
+border-radius:14px;
+padding:20px;
+font-family:monospace;
+font-size:14px;
+text-align:left;
+box-shadow:0 0 25px rgba(255,0,100,.45);
+}
+
+/* bottom fade */
+.fade{
+height:120px;
+background:linear-gradient(180deg,rgba(0,0,0,0),#2b0014);
+}
+</style>
+</head>
+
+<body>
+
+<div class="header">
+❤️ DANELYA ❤️
+</div>
+
+<div class="scene">
+  <div class="tree">
+    <div class="leaves">
+      <!-- HEART SHAPE -->
+      <span style="left:40px; top:10px">❤️</span>
+      <span style="left:80px; top:0">❤️</span>
+      <span style="left:120px; top:10px">❤️</span>
+
+      <span style="left:20px; top:40px">❤️</span>
+      <span style="left:60px; top:35px">❤️</span>
+      <span style="left:100px; top:35px">❤️</span>
+      <span style="left:140px; top:40px">❤️</span>
+
+      <span style="left:40px; top:70px">❤️</span>
+      <span style="left:80px; top:75px">❤️</span>
+      <span style="left:120px; top:70px">❤️</span>
+
+      <span style="left:60px; top:105px">❤️</span>
+      <span style="left:100px; top:105px">❤️</span>
+
+      <span style="left:80px; top:135px">❤️</span>
+    </div>
+
+    <div class="trunk"></div>
+  </div>
+</div>
+
+<div class="code-box">
+.San_Valentin { <br>
+&nbsp;&nbsp;position: absolute;<br>
+&nbsp;&nbsp;width: 90%;<br>
+&nbsp;&nbsp;font-size: 2rem;<br>
+&nbsp;&nbsp;font-family: "Te Amo";<br>
+&nbsp;&nbsp;transform: translateX(-50%);<br>
+}
+</div>
+
+<div class="fade"></div>
+
+</body>
+</html>
